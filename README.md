@@ -1,4 +1,4 @@
-# AI Sourcer MVP
+# TalentWizard - AI Powered Sourcing
 
 > **Intelligent Candidate Sourcing Platform** - AI-powered recruitment tool that searches multiple platforms, extracts candidate profiles, and generates personalized outreach messages.
 
@@ -10,7 +10,7 @@
 
 ## 🎯 Overview
 
-AI Sourcer MVP is a comprehensive recruitment automation platform that helps recruiters:
+TalentWizard is a comprehensive recruitment automation platform that helps recruiters:
 
 - **Parse Job Descriptions** with AI-powered skill extraction
 - **Search Multiple Platforms** (GitHub, Stack Overflow, Kaggle, Google X-Ray)
@@ -377,17 +377,5 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - [Frontend Documentation](frontend/README.md)
 - [API Documentation](http://localhost:8000/api/docs)
 
-### Getting Help
-- **Issues**: [GitHub Issues](https://github.com/your-username/TalentWizard/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/your-username/TalentWizard/discussions)
-- **Email**: support@aisourcer.com
-
-### Community
-- **Discord**: [Join our community](https://discord.gg/aisourcer)
-- **Twitter**: [@aisourcer](https://twitter.com/aisourcer)
-
----
-
-**Built with ❤️ by the AI Sourcer team**
 
 *Revolutionizing recruitment through artificial intelligence and automation.*
