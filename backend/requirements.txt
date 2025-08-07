@@ -1,0 +1,37 @@
+# AI Sourcer MVP v0.1 - Backend Dependencies
+# Python 3.11 required
+
+# Core FastAPI & Web Framework
+fastapi==0.111.3
+uvicorn[standard]==0.29.0
+pydantic==2.8.2
+pydantic-settings==2.4.0
+
+# Logging & Environment
+loguru==0.7.2
+python-dotenv==1.0.1
+
+# Database & ORM
+asyncpg==0.29.0
+sqlalchemy[asyncio]==2.0.31
+supabase-py==2.7.0
+
+# NLP & Text Processing
+spacy==3.7.5
+# Note: Install en_core_web_sm with: python -m spacy download en_core_web_sm
+
+# External APIs & Scraping
+PyGithub==2.3.0
+beautifulsoup4==4.12.3
+google-api-python-client==2.140.0
+openai==1.40.6
+httpx[http2]==0.27.0
+
+# Utilities
+python-multipart==0.0.9
+email-validator==2.2.0
+
+# Testing (dev dependencies)
+pytest==8.3.2
+pytest-asyncio==0.23.8
+vcrpy==6.0.1
