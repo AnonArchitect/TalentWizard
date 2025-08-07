@@ -1,4 +1,4 @@
-# TalentWizard - AI Powered Sourcing
+# TalentWizard
 
 > **Intelligent Candidate Sourcing Platform** - AI-powered recruitment tool that searches multiple platforms, extracts candidate profiles, and generates personalized outreach messages.
 
@@ -7,6 +7,8 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-Latest-red.svg)](https://fastapi.tiangolo.com/)
 [![Next.js](https://img.shields.io/badge/Next.js-14-black.svg)](https://nextjs.org/)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![GitHub Stars](https://img.shields.io/github/stars/AnonArchitect/TalentWizard?style=social)](https://github.com/AnonArchitect/TalentWizard/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/AnonArchitect/TalentWizard?style=social)](https://github.com/AnonArchitect/TalentWizard/network/members)
 
 ## 🎯 Overview
 
@@ -78,7 +80,7 @@ TalentWizard is a comprehensive recruitment automation platform that helps recru
 
 ### 1. **Automated Setup** (Recommended)
 ```bash
-git clone https://github.com/your-username/TalentWizard.git
+git clone https://github.com/AnonArchitect/TalentWizard.git
 cd TalentWizard
 ./setup.sh
 ```
@@ -373,9 +375,17 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ### Documentation
 - [Complete Setup Guide](COMPLETE_SETUP_GUIDE.md)
+- [Environment Setup Guide](ENV_SETUP_GUIDE.md)
 - [Backend Documentation](backend/README.md)
 - [Frontend Documentation](frontend/README.md)
 - [API Documentation](http://localhost:8000/api/docs)
 
+### Getting Help
+- **Issues**: [GitHub Issues](https://github.com/AnonArchitect/TalentWizard/issues)
+- **Discussions**: [GitHub Discussions](https://github.com/AnonArchitect/TalentWizard/discussions)
 
-*Revolutionizing recruitment through artificial intelligence and automation.*
+---
+
+**🚀 TalentWizard** - *Revolutionizing recruitment through artificial intelligence and automation.*
+
+Built with ❤️ by [AnonArchitect](https://github.com/AnonArchitect)
