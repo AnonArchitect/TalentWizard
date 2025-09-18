@@ -1,6 +1,6 @@
 # TalentWizard
 
-> **Intelligent Candidate Sourcing Platform** - AI-powered recruitment tool that searches multiple platforms, extracts candidate profiles, and generates personalized outreach messages.
+> **Intelligent Candidate Sourcing Platform** - Recruitment tool leveraging multiple agentic workflows that searches multiple platforms, extracts candidate profiles, and generates personalized outreach messages.
 
 [![Python](https://img.shields.io/badge/Python-3.11+-blue.svg)](https://www.python.org/downloads/)
 [![Node.js](https://img.shields.io/badge/Node.js-18+-green.svg)](https://nodejs.org/)
@@ -10,9 +10,9 @@
 [![GitHub Stars](https://img.shields.io/github/stars/AnonArchitect/TalentWizard?style=social)](https://github.com/AnonArchitect/TalentWizard/stargazers)
 [![GitHub Forks](https://img.shields.io/github/forks/AnonArchitect/TalentWizard?style=social)](https://github.com/AnonArchitect/TalentWizard/network/members)
 
-## 🎯 Overview
+## Overview
 
-TalentWizard is a comprehensive recruitment automation platform that helps recruiters:
+TalentWizard is a comprehensive recruitment automation platform that helps:
 
 - **Parse Job Descriptions** with AI-powered skill extraction
 - **Search Multiple Platforms** (GitHub, Stack Overflow, Kaggle, Google X-Ray)
@@ -20,38 +20,38 @@ TalentWizard is a comprehensive recruitment automation platform that helps recru
 - **Generate Personalized Outreach** with AI-crafted messages
 - **Manage Recruitment Pipeline** with shortlisting and tracking
 
-## ✨ Key Features
+## Key Features
 
-### 🤖 **AI-Powered Job Analysis**
+### **AI-Powered Job Analysis**
 - Extract skills, requirements, and experience levels from job descriptions
 - Classify requirements as "must-have" vs "nice-to-have"
 - Auto-detect company, location, and remote work options
 
-### 🔍 **Multi-Platform Candidate Search**
+### **Multi-Platform Candidate Search**
 - **GitHub**: Search by skills, location, and repository activity
 - **Stack Overflow**: Find developers by expertise and reputation
 - **Kaggle**: Discover data scientists and ML engineers
 - **Google X-Ray**: Advanced search across professional platforms
 
-### 📊 **Intelligent Candidate Ranking**
+### **Intelligent Candidate Ranking**
 - Skill matching algorithms with relevance scoring
 - Experience level assessment
 - Platform-specific metrics integration
 - Customizable ranking criteria
 
-### ✉️ **AI-Generated Outreach**
+### **AI-Generated Outreach**
 - Personalized messages using OpenAI GPT models
 - Multiple tone options (friendly, formal, casual)
 - Company and role-specific customization
 - Bulk message generation capabilities
 
-### 📱 **Modern Web Interface**
+### **Modern Web Interface**
 - Responsive React/Next.js frontend
 - Real-time search progress tracking
 - Candidate management and shortlisting
 - Dashboard with recruitment analytics
 
-## 🏗️ Architecture
+## Architecture
 
 ```
 ┌─────────────────┐    ┌─────────────────┐    ┌─────────────────┐
@@ -76,11 +76,11 @@ TalentWizard is a comprehensive recruitment automation platform that helps recru
                     └─────────────────┘
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 ### 1. **Automated Setup** (Recommended)
 ```bash
-git clone https://github.com/AnonArchitect/TalentWizard.git
+git clone https://github.com/austenknu/TalentWizard.git
 cd TalentWizard
 ./setup.sh
 ```
@@ -108,7 +108,7 @@ cp frontend/.env.example frontend/.env.local
 - **Frontend**: http://localhost:3000
 - **Backend API**: http://localhost:8000/api/docs
 
-## 📋 Prerequisites
+## Prerequisites
 
 ### Required Services
 - [Supabase Account](https://supabase.com) (Database & Auth)
@@ -121,7 +121,7 @@ cp frontend/.env.example frontend/.env.local
 - **Node.js 18+**
 - **Git**
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 TalentWizard/
@@ -153,7 +153,7 @@ TalentWizard/
 └── README.md                # This file
 ```
 
-## 🔧 Configuration
+## Configuration
 
 ### Backend Configuration (`backend/.env`)
 ```bash
@@ -182,7 +182,7 @@ NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
 NEXT_PUBLIC_API_URL=http://localhost:8000
 ```
 
-## 🎮 Usage Examples
+## Usage Examples
 
 ### 1. **Parse Job Description**
 ```python
@@ -249,7 +249,7 @@ POST /api/v1/jobs/{job_id}/candidates/{candidate_id}/outreach
 }
 ```
 
-## 🧪 Testing
+## Testing
 
 ### Backend Tests
 ```bash
@@ -275,7 +275,7 @@ npm run test:coverage
 npm run test:e2e
 ```
 
-## 🚀 Deployment
+## Deployment
 
 ### Production Environment
 ```bash
@@ -293,7 +293,7 @@ docker-compose -f docker-compose.prod.yml up -d
 - **Google Cloud Run** serverless deployment
 - **Traditional VPS** with nginx reverse proxy
 
-## 📊 Performance
+## Performance
 
 ### Backend Performance
 - **Response Time**: < 200ms for API calls
@@ -307,7 +307,7 @@ docker-compose -f docker-compose.prod.yml up -d
 - **Time to Interactive**: < 3s
 - **Bundle Size**: < 500KB (gzipped)
 
-## 🔒 Security
+## Security
 
 ### Authentication & Authorization
 - **Supabase Auth** with JWT tokens
@@ -327,7 +327,7 @@ docker-compose -f docker-compose.prod.yml up -d
 - **API Key Rotation** support
 - **Audit Logging** for sensitive operations
 
-## 🤝 Contributing
+## Contributing
 
 1. **Fork the repository**
 2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
@@ -341,37 +341,11 @@ docker-compose -f docker-compose.prod.yml up -d
 - Update **documentation** for API changes
 - Use **conventional commits** for commit messages
 
-## 📈 Roadmap
-
-### Phase 1 (Current) - MVP
-- ✅ Job description parsing
-- ✅ Multi-platform candidate search
-- ✅ AI-powered message generation
-- ✅ Web interface and authentication
-
-### Phase 2 - Enhanced Features
-- [ ] Advanced candidate filtering
-- [ ] Bulk operations and workflows
-- [ ] Email integration and tracking
-- [ ] Advanced analytics dashboard
-
-### Phase 3 - Enterprise Features
-- [ ] Team collaboration tools
-- [ ] Custom AI model fine-tuning
-- [ ] API rate optimization
-- [ ] Advanced reporting and insights
-
-### Phase 4 - Scale & Integrations
-- [ ] ATS integrations (Greenhouse, Lever)
-- [ ] LinkedIn integration
-- [ ] Mobile application
-- [ ] Enterprise SSO support
-
-## 📄 License
+## License
 
 This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 
-## 🙋‍♂️ Support
+## Support
 
 ### Documentation
 - [Complete Setup Guide](COMPLETE_SETUP_GUIDE.md)
@@ -380,12 +354,4 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 - [Frontend Documentation](frontend/README.md)
 - [API Documentation](http://localhost:8000/api/docs)
 
-### Getting Help
-- **Issues**: [GitHub Issues](https://github.com/AnonArchitect/TalentWizard/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/AnonArchitect/TalentWizard/discussions)
-
----
-
-**🚀 TalentWizard** - *Revolutionizing recruitment through artificial intelligence and automation.*
-
-Built with ❤️ by [AnonArchitect](https://github.com/AnonArchitect)
+**TalentWizard** - *Revolutionizing recruitment through artificial intelligence and automation.*
